@@ -1,0 +1,43 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+h1 {
+    background-color: black;
+    text-align: center;
+    color: aliceblue;
+}
+
+
+#allArticles {
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+.oneArticleCard {
+    width: 21%;
+    /* border: 2px red solid; */
+    border-radius: 10px;
+    background-color: rgb(200, 189, 189);
+}
+
+
+.oneArticleCard img {
+    width: 100%;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+#mainArticle {
+    width: 90%;
+    margin: auto;
+    margin-bottom: 40px;
+}
+
+#mainArticle img {
+    width: 100%;
+}
