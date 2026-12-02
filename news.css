@@ -25,6 +25,12 @@ h1 {
     background-color: rgb(200, 189, 189);
 }
 
+.oneArticleCard p,
+.oneArticleCard h3 {
+    padding: 10px;
+}
+
+
 
 .oneArticleCard img {
     width: 100%;
