@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.personCard img {
+    width: 100%;
+    border-radius: 50%;
+}
+
+
+.personCard h3 {
+    text-align: center;
+}
+
+
+
+.personCard {
+    width: 240px;
+    border: 2px solid red;
+    padding: 10px;
+}
+
+
+#profilesGallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 70%;
+}
+
+
+#divAroundAll {
+    display: flex;
+}
